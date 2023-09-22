@@ -1,0 +1,37 @@
+![](https://github.com/Robou/LidarHD/blob/main/images/violettesZ3.jpg)
+ Pelvoux, Glacier des Violettes, super à manipuler en 3D pour comprendre l’enchaînement des rappels du parcours de la descente
+
+![](https://github.com/Robou/LidarHD/blob/main/images/RaateauV1_Z3.jpg)
+ Le Râteau E arête sud. De droite à gauche : Tête Nord du Replat, Brêche du Râteau, arête S du Rateau E, Râteau E, et à l’extrême gauche, pilier Paquet
+
+![](https://github.com/Robou/LidarHD/blob/main/images/RaateauV2_Z3.jpg)
+ Râteau, arête sud vue du sud
+
+![](https://github.com/Robou/LidarHD/blob/main/images/RouiesZ3.jpg)
+ Face sud des Rouies, éperon Sud au centre (voie dite Rébuffat)
+
+![](https://github.com/Robou/LidarHD/blob/main/images/Vires_Ailefroide_V1_Z3_annotation.jpg)
+ Vires de l’Ailefroide Orientale. En rouge, le couloir de neige, en vert, le trajet que j’ai fait quand j’y suis allé. En bleu : trajet normal ? je me souviens avoir hésité au milieu de la pente avant de rebrousser chemin.
+
+![](https://github.com/Robou/LidarHD/blob/main/images/ecrins.jpeg)
+ Barre des Écrins face nord à droite, face sud à gauche avec au fond le pic Coolidge.
+
+![](https://github.com/Robou/LidarHD/blob/main/images/midi_V2_Z3.jpg)
+ Aiguille du Midi, arête nord, vue en contreplongée de la sortie du téléphérique. en contrebas à droite, l’éperon Frendo. On voit des alpinistes descendant l’arête.
+
+![](https://github.com/Robou/LidarHD/blob/main/images/midi_V3_Z3.jpg)
+ Aiguille du Midi, face nord, éperon Frendo. Noter le câble du téléphérique
+
+![](https://github.com/Robou/LidarHD/blob/main/images/moine_V1_Z3.jpg)
+ Aiguille du Moine, Arête Sud : gendarme en Té et gendarme Diamant. à droite, le labyrinthe de la face sud où passe la voie normale
+
+![](https://github.com/Robou/LidarHD/blob/main/images/moine_V2_Z3.jpg)
+ Aiguille du Moine, face sud complète
+
+![](https://github.com/Robou/LidarHD/blob/main/images/moine_V3_Z3.jpg)
+ Aiguille du Moine : attaque de la face sud. On voit la rimaye un peu ouverte, la plate-forme du dernier rappel, et le début de la vire diagonale pour aller à l’arête sud.
+
+![](https://github.com/Robou/LidarHD/blob/main/images/GrandCapV1_Z3.jpg)
+ Grand Capucin et satellites. à droite, pointe Adolphe Rey
+
+Images : CC-BY-SA [Romain Bousson](https://github.com/Robou)
