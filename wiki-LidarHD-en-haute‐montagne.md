@@ -1,3 +1,12 @@
+# Sommaire
+## Prévisualisation des données LidarHD en haute-montagne
+Voir exemples ci-dessous. Work in progress. La structure de ce wiki peut évoluer vite
+
+## Tuto : création de mesh à partir de LidarHD
+Traitement des données [LidarHD](https://ign.fr/institut/lidar-hd-vers-une-nouvelle-cartographie-3d-du-territoire) de l'IGN appliqué à l'environnement haute-montagne.
+
+-> Le tuto se trouve sur la page Wiki ici : https://github.com/Robou/LidarHD/wiki
+
 # Tuto : création de mesh à partir de LidarHD
 Traitement des données [LidarHD](https://ign.fr/institut/lidar-hd-vers-une-nouvelle-cartographie-3d-du-territoire) de l'IGN appliqué à l'environnement haute-montagne.
 
