@@ -34,4 +34,7 @@
 ![](https://github.com/Robou/LidarHD/blob/main/images/GrandCapV1_Z3.jpg)
  Grand Capucin et satellites. à droite, pointe Adolphe Rey
 
+![](https://github.com/Robou/LidarHD/blob/main/images/MeijePicCentral_FN_V1_Z3.jpg)
+Mise en évidence des pentes de neige entre 50 et 55° au dessus de la rimaye de la voie normale du Doigt de Dieu à la Meije.
+
 Images : CC-BY-SA [Romain Bousson](https://github.com/Robou)
