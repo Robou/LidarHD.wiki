@@ -37,4 +37,7 @@
 ![](https://github.com/Robou/LidarHD/blob/main/images/MeijePicCentral_FN_V1_Z3.jpg)
 Mise en évidence des pentes de neige entre 50 et 55° au dessus de la rimaye de la voie normale du Doigt de Dieu à la Meije.
 
+![](https://github.com/Robou/LidarHD/blob/main/images/COPCviewer_hobu1.png)
+Visualisation simplifiée de nuages de points avec l'interface web [viewer.copc.io](https://viewer.copc.io/) (voir Tuto2)
+
 Images : CC-BY-SA [Romain Bousson](https://github.com/Robou)
