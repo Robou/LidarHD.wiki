@@ -1,6 +1,6 @@
 Work in progress, la structure et le contenu peut évoluer rapidement :)
 
-Si vous voulez juste ouvrir et visualiser des nuages de points, le plus facile et immédiat actuellement est de télécharger la dalle IGN du lieu désiré, puis de l'ouvrir avec l'interface web [*viewer.copc.io*](https://viewer.copc.io/). Voir ci-dessous au chapitre Liens Externes.
+Si vous voulez juste ouvrir et visualiser des nuages de points, le plus facile et immédiat actuellement est de [télécharger la dalle IGN](https://geoservices.ign.fr/lidarhd#telechargementclassifiees) du lieu désiré, puis de l'ouvrir avec l'interface web [*viewer.copc.io*](https://viewer.copc.io/). Voir ci-dessous au chapitre Liens Externes.
 
 ### Sommaire : 
 * [Exemples d'illustration et d'applications](../Exemples-d'illustration) 
@@ -11,7 +11,7 @@ Si vous voulez juste ouvrir et visualiser des nuages de points, le plus facile e
 ***
 ### Lien externes : 
 * :star::star::star::star: [**viewer.copc.io**](https://viewer.copc.io/) **Ouvrir et visualiser très facilement des fichiers lidar**
+* :globe_with_meridians: :link: Interface de téléchargement des dalles IGN de LidarHD : [geoservices.ign.fr/lidarhd#telechargementclassifiees](https://geoservices.ign.fr/lidarhd#telechargementclassifiees)
 * [Tuto QGIS pour ouvrir des fichiers LidarHD](https://forum.openstreetmap.fr/t/explorer-les-donnees-lidar-hd-sur-qgis/15694)
 * Site web CloudCompare : [www.cloudcompare.org](https://www.cloudcompare.org)
 * Wiki CloudCompare : [www.cloudcompare.org/doc/wiki](https://www.cloudcompare.org/doc/wiki)
-* Interface de téléchargement des dalles IGN de LidarHD : [geoservices.ign.fr/lidarhd#telechargementclassifiees](https://geoservices.ign.fr/lidarhd#telechargementclassifiees)
