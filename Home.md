@@ -1,6 +1,6 @@
 Work in progress, la structure et le contenu peut évoluer rapidement :)
 
-Si vous voulez juste ouvrir et visualiser des nuages de points, le plus facile et immédiat actuellement est de [télécharger la dalle IGN](https://geoservices.ign.fr/lidarhd#telechargementclassifiees) du lieu désiré, puis de l'ouvrir avec l'interface web [*viewer.copc.io*](https://viewer.copc.io/). Voir ci-dessous au chapitre Liens Externes.
+:sos: Si vous voulez juste ouvrir et visualiser des nuages de points, le plus facile et immédiat actuellement est de [télécharger la dalle IGN](https://geoservices.ign.fr/lidarhd#telechargementclassifiees) du lieu désiré, puis de l'ouvrir avec l'interface web [*viewer.copc.io*](https://viewer.copc.io/). Il suffit de glisser-déposer un fichier `.laz` !
 
 ### Sommaire : 
 * [Exemples d'illustration et d'applications](../Exemples-d'illustration) 
