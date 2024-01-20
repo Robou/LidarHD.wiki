@@ -1,3 +1,9 @@
+![](https://github.com/Robou/LidarHD/blob/main/images/moine2_ret.jpg)
+Aiguille du Moine, Arête Sud classique en rouge. réchappe possible en bleu, descente en vert
+
+![](https://github.com/Robou/LidarHD/blob/main/images/moine2_ret.jpg)
+Détail du cheminement des crux de l'arête sud du Moine
+
 ![](https://github.com/Robou/LidarHD/blob/main/images/violettesZ3.jpg)
  Pelvoux, Glacier des Violettes, super à manipuler en 3D pour comprendre l’enchaînement des rappels du parcours de la descente
 
