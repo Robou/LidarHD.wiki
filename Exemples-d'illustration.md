@@ -1,7 +1,7 @@
 ![](https://github.com/Robou/LidarHD/blob/main/images/moine2_ret.jpg)
 Aiguille du Moine, Arête Sud classique en rouge. réchappe possible en bleu, descente en vert
 
-![](https://github.com/Robou/LidarHD/blob/main/images/moine2_ret.jpg)
+![](https://github.com/Robou/LidarHD/blob/main/images/moine3_ret.jpg)
 Détail du cheminement des crux de l'arête sud du Moine
 
 ![](https://github.com/Robou/LidarHD/blob/main/images/violettesZ3.jpg)
