@@ -1,10 +1,12 @@
-<img src="https://github.com/Robou/LidarHD/blob/main/images/moine2_ret.jpg" width="600">
+<img src="https://github.com/Robou/LidarHD/blob/main/images/moine2_ret.jpg" width="300">
+<img src="https://github.com/Robou/LidarHD/blob/main/images/moine5_ret.jpg" width="300">
 
-Aiguille du Moine, Arête Sud classique en rouge. réchappe possible en bleu, descente en vert
+Aiguille du Moine, Arête Sud classique en rouge. réchappe possible en bleu, descente en vert. Ouvrir l'image dans un nouvel onglet pour la consulter en pleine définition 1080 x 1920 px.
 
 <img src="https://github.com/Robou/LidarHD/blob/main/images/moine3_ret.jpg" width="300">
+<img src="https://github.com/Robou/LidarHD/blob/main/images/moine4_ret.jpg" width="300">
 
-Détail du cheminement des crux de l'arête sud du Moine
+Détail du cheminement des crux de l'arête sud du Moine. Ouvrir l'image dans un nouvel onglet pour la consulter en pleine définition 1080 x 1920 px.
 
 ![](https://github.com/Robou/LidarHD/blob/main/images/violettesZ3.jpg)
  Pelvoux, Glacier des Violettes, super à manipuler en 3D pour comprendre l’enchaînement des rappels du parcours de la descente
