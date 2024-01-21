@@ -11,7 +11,12 @@ Détail du cheminement des crux de l'arête sud du Moine. Ouvrir l'image dans un
 <img src="https://github.com/Robou/LidarHD/blob/main/images/drus1_ret.jpg" width="300">
 <img src="https://github.com/Robou/LidarHD/blob/main/images/drus2_ret.jpg" width="300">
 
-Les Drus, face nord, face sud
+Les Drus, face nord, face sud.
+
+<img src="https://github.com/Robou/LidarHD/blob/main/images/isola.jpg" height="500">
+<img src="https://github.com/Robou/LidarHD/blob/main/images/isola2.jpg" height="500">
+
+L'arête sud de la Tête de Combe Grosse à Isola 2000, avec réchappe impromptue...
 
 ![](https://github.com/Robou/LidarHD/blob/main/images/violettesZ3.jpg)
  Pelvoux, Glacier des Violettes, super à manipuler en 3D pour comprendre l’enchaînement des rappels du parcours de la descente
