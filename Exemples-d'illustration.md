@@ -8,6 +8,11 @@ Aiguille du Moine, Arête Sud classique en rouge. réchappe possible en bleu, de
 
 Détail du cheminement des crux de l'arête sud du Moine. Ouvrir l'image dans un nouvel onglet pour la consulter en pleine définition 1080 x 1920 px.
 
+<img src="https://github.com/Robou/LidarHD/blob/main/images/drus1_ret.jpg" width="300">
+<img src="https://github.com/Robou/LidarHD/blob/main/images/drus2_ret.jpg" width="300">
+
+Les Drus, face nord, face sud
+
 ![](https://github.com/Robou/LidarHD/blob/main/images/violettesZ3.jpg)
  Pelvoux, Glacier des Violettes, super à manipuler en 3D pour comprendre l’enchaînement des rappels du parcours de la descente
 
