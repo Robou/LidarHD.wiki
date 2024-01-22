@@ -1,7 +1,7 @@
 <img src="https://github.com/Robou/LidarHD/blob/main/images/moine2_ret.jpg" width="300">
 <img src="https://github.com/Robou/LidarHD/blob/main/images/moine5_ret.jpg" width="300">
 
-Aiguille du Moine, Arête Sud classique en rouge. réchappe possible en bleu, descente en vert. Ouvrir l'image dans un nouvel onglet pour la consulter en pleine définition 1080 x 1920 px.
+Aiguille du Moine, Arête Sud classique en rouge. réchappe possible en bleu, descente en vert. Ouvrir l'image dans un nouvel onglet pour la consulter en pleine définition 1080 x 1920 px.Rendu sous Blender/Cycles.
 
 <img src="https://github.com/Robou/LidarHD/blob/main/images/moine3_ret.jpg" width="300">
 <img src="https://github.com/Robou/LidarHD/blob/main/images/moine4_ret.jpg" width="300">
@@ -12,6 +12,11 @@ Détail du cheminement des crux de l'arête sud du Moine. Ouvrir l'image dans un
 <img src="https://github.com/Robou/LidarHD/blob/main/images/drus2_ret.jpg" width="300">
 
 Les Drus, face nord, face sud.
+
+<img src="https://github.com/Robou/LidarHD/blob/main/images/ecclesiastiques1.jpg" width="500">
+La châine des ecclésiastiques : 1er plan le Moine, puis derrière, l'arête du Moine qui monte à l'Aiguille Verte en passant par la Nonne et l'Évèque...
+Rendu sous Blender/EEVEE : je n'ai pas assez de mémoire RAM pour le rendu de plus d'une dalle de 1x1 km en très haute définition en ray-tracing photoréaliste (Cycles). Il reste cependant la possibilité d'ajouter un effet de brume atmosphérique et de meilleures ombres.
+
 
 <img src="https://github.com/Robou/LidarHD/blob/main/images/isola.jpg" height="500">
 <img src="https://github.com/Robou/LidarHD/blob/main/images/isola2.jpg" height="500">
